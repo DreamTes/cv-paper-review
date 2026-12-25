@@ -1,0 +1,4 @@
+interface:
+  display_name: "计算机视觉论文审稿"
+  short_description: "核查计算机视觉论文的关键证据，撰写初审、复审或润色已有英文意见"
+  default_prompt: "请用 $cv-paper-review 审阅这篇论文，用自然、直接的英文写给作者，重点展开最影响结论的问题。"

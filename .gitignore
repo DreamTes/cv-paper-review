@@ -1,0 +1,12 @@
+# Track only the skill and its documentation. Keep review materials out of Git.
+*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/agents/
+!/agents/openai.yaml
+!/references/
+!/references/cv-checks.md
+!/references/language-review.md
+!/references/review-examples.md
+!/references/writing-style.md
