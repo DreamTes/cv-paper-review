@@ -10,9 +10,17 @@
 
 若论文只报告两套完整系统在同一测试集上的表现，并已说明结构差异，就删去这条归因质疑。
 
+## 同一数学性质，何时值得写
+
+作者把召回提升归因于评分平方后有更多小目标进入前五名。若对同一组正分数只做平方，这个解释就有疑问。
+
+> Squaring positive scores preserves their order. How could this step alone bring more small objects into the top five?
+
+若作者只说平方后通过固定阈值的候选框变了，排序不变与这个解释相容，省略这条意见。
+
 ## 不同稿件中的短评
 
-> A house number may appear only once in an image. What keeps the gate in Eq. (4) from suppressing perfectly sharp digits?
+> Eq. (4) downweights patches with no close match. What happens to sharp details that appear only once, such as a house number?
 
 > Both matchers rank patches by cosine similarity. Is the new step the way the matches are combined?
 
