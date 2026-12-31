@@ -2,21 +2,27 @@
 
 以下均为虚构情境。根据稿件取舍，不套用条数或句式。
 
-## 初审
+## 同一项实验，结论不同
 
-> Matching repeated patches works well on brickwork. I am less convinced that a poor match is a reliable sign of blur.
->
-> 1. A house number may appear only once in an image. What keeps the gate in Eq. (4) from suppressing perfectly sharp digits?
->
-> 2. Both the proposed matcher and the one in Fig. 2 rank patches by cosine similarity. Is the novelty in how the matches are combined?
->
-> 3. The weights in Fig. 6 peak along edges. A simple contrast detector would give a similar pattern, even without estimating blur.
+新系统同时换了检测头和骨干。若作者把增益归给检测头，可以写下面这条意见。
 
-## 独立短评
+> Table 3 changes both the backbone and the detection head. What ties the gain specifically to the head?
 
-> For positive scores, squaring leaves the ranking unchanged. How does this step alter the top five proposals?
+若论文只报告两套完整系统在同一测试集上的表现，并已说明结构差异，就删去这条归因质疑。
 
-> Every test image is a new distortion of a training image. Table 2 tells us little about generalization to unseen content.
+## 不同稿件中的短评
+
+> A house number may appear only once in an image. What keeps the gate in Eq. (4) from suppressing perfectly sharp digits?
+
+> Both matchers rank patches by cosine similarity. Is the new step the way the matches are combined?
+
+> The weights in Fig. 6 peak along edges. A contrast detector could produce a similar pattern without estimating blur.
+
+> Does the timing in Table 4 include alignment?
+
+如果唯一疑问是图文出入，直接点明即可。
+
+> Fig. 3 places normalization before fusion. Eq. (5) gives the opposite order.
 
 ## 复审
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "计算机视觉论文审稿"
-  short_description: "从创新性、设计动机和可解释性出发，撰写或润色简洁的计算机视觉审稿意见"
-  default_prompt: "请用 $cv-paper-review 审阅这篇论文，优先考虑创新性、设计动机和可解释性，用简洁的英文写短总评和几条意见。"
+  short_description: "结合稿件的具体主张和证据，撰写或润色简洁的计算机视觉审稿意见"
+  default_prompt: "请用 $cv-paper-review 审阅这篇论文，用简洁的英文写短总评，只提出有依据、值得作者回应的问题。"
